@@ -48,9 +48,9 @@ Some enterprise implementations are proprietary; I describe my responsibilities 
 
 ## Credentials
 
-- **Claude Certified Developer — Foundations** (Anthropic; issued 25 Nov 2026, expires 25 Nov 2027) · [Verify credential](https://www.credly.com/badges/a1176168-5158-4f98-9f3c-48defe086511)
 - **Claude Certified Associate — Foundations** (proctored certification) · [Verify credential](https://www.credly.com/badges/f15e1684-aa5a-428b-b653-bf1332181afa/public_url)
-- **IBM RAG and Agentic AI Professional Certificate** (Coursera program completion; not a proctored industry certification) · [Verify completion](https://coursera.org/verify/professional-cert/MCQCW1VO7ZNV)
+- **Claude Certified Developer — Foundations** (Anthropic) · [Verify credential](https://www.credly.com/badges/a1176168-5158-4f98-9f3c-48defe086511)
+-- **IBM RAG and Agentic AI Professional Certificate** (Coursera program completion; not a proctored industry certification) · [Verify completion](https://coursera.org/verify/professional-cert/MCQCW1VO7ZNV)
 - **Claude Partner Badge — Claude Code** (partner training badge) · [Verify badge](https://www.credly.com/badges/5d7ab882-c845-41ea-ae09-f82c6a0c8e66/public_url)
 
 For career history and a fuller project breakdown, see my [portfolio](https://nikhiltulsani1.github.io/).
